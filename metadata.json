@@ -1,0 +1,6 @@
+{
+  "name": "Marvel Chronicle",
+  "description": "Interactive chronological, release-order, and phase-by-phase timelines for all Marvel Cinematic Universe movies with trailer links, character and phase filtering, watch progress tracking, and deep lore analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
